@@ -1,0 +1,78 @@
+{
+  "schema_version": "v1",
+  "source_file": "accounts.csv",
+  "primary_key": "account_id",
+  "foreign_keys": [
+    {
+      "field": "customer_ref",
+      "references": "customers.customer_id"
+    }
+  ],
+  "format": {
+    "type": "csv",
+    "delimiter": ",",
+    "encoding": "UTF-8",
+    "header": true
+  },
+  "fields": [
+    {
+      "name": "account_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "customer_ref",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "account_type",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "account_status",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "open_date",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "product_tier",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "mobile_number",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "digital_channel",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "credit_limit",
+      "type": "decimal",
+      "precision": 12,
+      "scale": 2,
+      "nullable": true
+    },
+    {
+      "name": "current_balance",
+      "type": "decimal",
+      "precision": 12,
+      "scale": 2,
+      "nullable": false
+    },
+    {
+      "name": "last_activity_date",
+      "type": "string",
+      "nullable": true
+    }
+  ]
+}

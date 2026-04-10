@@ -1,0 +1,108 @@
+{
+  "schema_version": "v1",
+  "source_file": "transactions.jsonl",
+  "primary_key": "transaction_id",
+  "foreign_keys": [
+    {
+      "field": "account_id",
+      "references": "accounts.account_id"
+    }
+  ],
+  "format": {
+    "type": "jsonl",
+    "encoding": "UTF-8"
+  },
+  "fields": [
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "account_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "transaction_date",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "transaction_time",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "transaction_type",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "merchant_category",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "amount",
+      "type": "decimal",
+      "precision": 12,
+      "scale": 2,
+      "nullable": false
+    },
+    {
+      "name": "currency",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "channel",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "location",
+      "type": "struct",
+      "nullable": true,
+      "fields": [
+        {
+          "name": "province",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "coordinates",
+          "type": "string",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "metadata",
+      "type": "struct",
+      "nullable": false,
+      "fields": [
+        {
+          "name": "device_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "session_id",
+          "type": "string",
+          "nullable": true
+        },
+        {
+          "name": "retry_flag",
+          "type": "boolean",
+          "nullable": false
+        }
+      ]
+    }
+  ]
+}

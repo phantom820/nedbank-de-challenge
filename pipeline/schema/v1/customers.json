@@ -1,0 +1,73 @@
+{
+  "schema_version": "v1",
+  "source_file": "customers.csv",
+  "primary_key": "customer_id",
+  "format": {
+    "type": "csv",
+    "delimiter": ",",
+    "encoding": "UTF-8",
+    "header": true
+  },
+  "fields": [
+    {
+      "name": "customer_id",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "id_number",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "first_name",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "last_name",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "dob",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "gender",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "province",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "income_band",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "segment",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "risk_score",
+      "type": "integer",
+      "nullable": false
+    },
+    {
+      "name": "kyc_status",
+      "type": "string",
+      "nullable": false
+    },
+    {
+      "name": "product_flags",
+      "type": "string",
+      "nullable": false
+    }
+  ]
+}
